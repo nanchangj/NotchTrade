@@ -1,0 +1,6 @@
+.DS_Store
+build/
+*.app/Contents/MacOS/*
+xcuserdata/
+.idea/
+.vscode/
